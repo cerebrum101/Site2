@@ -55,12 +55,12 @@ const ExperienceItem = ({ role, org, url, date, line, links, onOpen, detailLabel
   </div>
 );
 
-const ProjectItem = ({ name, url, line, onOpen, detailLabel }) => (
+const ProjectItem = ({ name, url, links, line, onOpen, detailLabel }) => (
   <div style={{ marginBottom: "1.25rem" }}>
     <span style={{ fontWeight: 500 }}>{name}</span>
     <p style={{ ...secondary, ...small, marginTop: "0.15rem" }}>{line}</p>
     <div className="entry-actions">
-      <ResourceLinks url={url} />
+      <ResourceLinks url={links?.length ? undefined : url} links={links} />
       <button type="button" className="more-button" onClick={onOpen}>[{detailLabel}]</button>
     </div>
   </div>
@@ -354,7 +354,7 @@ export default function Home() {
       {/* Projects */}
       <Section title={t("home.projects")}>
         {projects.map((p, i) => (
-          <ProjectItem key={i} {...p} detailLabel={detailLabel} onOpen={() => setActiveDetail({ ...p, title: p.name, subtitle: "Project", links: [{ label: "website", url: p.url }], story: getDetailStory(lang, p.id) || getDetailStory(lang, p.name) })} />
+          <ProjectItem key={i} {...p} detailLabel={detailLabel} onOpen={() => setActiveDetail({ ...p, title: p.name, subtitle: t("home.projects"), links: p.links?.length ? p.links : [{ label: "website", url: p.url }], story: getDetailStory(lang, p.id) || getDetailStory(lang, p.name) })} />
         ))}
       </Section>
 

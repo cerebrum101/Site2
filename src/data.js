@@ -16,6 +16,7 @@ const DATA = {
     now:
       "Research Assistant at INMET, working with Prof. Yanwei Wang on Fourier Neural Operators for engineering PDEs. " +
       "Presented this work at AIDME-2026 and published an abstract in the CMAI 2026 Book of Abstracts. " +
+      "Selected for a 2027 international research internship grant from the Shakhmardan Yessenov Foundation. " +
       "Member of the AI Leadership Program community, a joint 01.AI, Q.AI, and Alem.ai initiative under Kai-Fu Lee's mentorship. " +
       "Education Consultant at BI Education, building AI-driven lessons for UNT preparation. " +
       "Organizing committee member at Beyond Curriculum, running international contests with 2000+ participants.",
@@ -121,6 +122,34 @@ const DATA = {
     ],
     projects: [
       {
+        name: "KZ Visa RAG",
+        url: "https://cerebrum101.github.io/kz-visa-rag/",
+        line: "A visa-information assistant for Kazakhstan citizens. Retrieves dated passages from official sources and cites them in answers.",
+        details: ["Built multilingual BM25 retrieval, citation-linked answers, and scheduled updates to the source corpus.", "Independent project; not an official service or legal advice."],
+        links: [{ label: "demo", url: "https://cerebrum101.github.io/kz-visa-rag/" }, { label: "GitHub", url: "https://github.com/cerebrum101/kz-visa-rag" }],
+      },
+      {
+        name: "KTZ Live",
+        url: "https://cerebrum101.github.io/ktz-live/",
+        line: "An interactive map prototype that estimates passenger train positions from sampled timetables and OpenStreetMap rail geometry.",
+        details: ["Supports timeline playback and shows when timetable snapshots are stale.", "Coverage is partial; estimates are not GPS positions and do not account for delays or cancellations."],
+        links: [{ label: "demo", url: "https://cerebrum101.github.io/ktz-live/" }, { label: "GitHub", url: "https://github.com/cerebrum101/ktz-live" }],
+      },
+      {
+        name: "ModalStripe",
+        url: "https://github.com/cerebrum101/modal-stripe",
+        line: "A controlled study of gated modal memory and attention in small character language models. The manuscript, code, and experiment records are public.",
+        details: ["Compared models at about 121,000 parameters over three seeds. Results are specific to the small models and evaluation used."],
+        links: [{ label: "code", url: "https://github.com/cerebrum101/modal-stripe" }, { label: "manuscript", url: "https://github.com/cerebrum101/modal-stripe/blob/main/modal-stripe.pdf" }],
+      },
+      {
+        name: "KZ RAG Eval",
+        url: "https://github.com/cerebrum101/kz-rag-eval",
+        line: "Compared Qwen 2.5 3B with and without BM25 retrieval on 21 Kazakh, Russian, and English cases grounded in eGov Kazakhstan.",
+        details: ["The 21 cases cover seven underlying facts. The results are a small benchmark, not a general multilingual performance claim."],
+        links: [{ label: "code", url: "https://github.com/cerebrum101/kz-rag-eval" }, { label: "results", url: "https://github.com/cerebrum101/kz-rag-eval/blob/main/results/qwen-rag-smoke-summary.md" }],
+      },
+      {
         name: "Course Planner",
         url: "https://courseplan.app",
         line: "Mind-map visualizer for NU course prerequisites. 2000+ active users every semester — 30% of all undergrads.",
@@ -140,7 +169,8 @@ const DATA = {
       },
     ],
     education: [
-      { degree: "BSc Mathematics", school: "Nazarbayev University", date: "2023 – Present", line: "Undergraduate study in pure and applied mathematics.", details: ["Core study includes real and complex analysis, probability, statistics, differential equations, PDEs, numerical methods, algebra, and programming."] },
+      { degree: "BSc Mathematics (Dean’s List)", school: "Nazarbayev University", date: "2024 – 2028 (expected)", line: "Undergraduate study in pure and applied mathematics.", details: ["Core study includes real and complex analysis, probability, statistics, differential equations, PDEs, numerical methods, algebra, and programming."] },
+      { degree: "Foundation Year Program", school: "Nazarbayev University", date: "2023 – 2024" },
       { degree: "Data Analysis Fundamentals", school: "Astana Hub × Digital & AI Ministry × Udacity", date: "Apr – Aug 2025", line: "Applied data-analysis training delivered through a national technology initiative.", details: ["Completed the Data Analysis Fundamentals program run by Astana Hub, Kazakhstan's Digital & AI Ministry, and Udacity."] },
     ],
     coursework: [
@@ -161,7 +191,8 @@ const DATA = {
       "Programming Fundamentals",
     ],
     awards: [
-      { year: "2026", text: "Republican Student Subject Olympiad in Mathematics — Honorable Mention, Nazarbayev University", details: ["Recognized for commendable performance at the Republican Student Subject Olympiad in Mathematics, held April 11–12, 2026.", "Also received a formal letter of commendation from the Department of Mathematics."], links: [{ label: "diploma", url: "/certificates/republican-olympiad-honorable-mention.jpg" }, { label: "commendation", url: "/certificates/republican-olympiad-commendation.jpg" }] },
+      { year: "2026", text: "Shakhmardan Yessenov Foundation — 2027 Research Internships Program grant (7 selected from 166 applicants)", details: ["One of seven recipients selected from 166 applicants nationwide and the only undergraduate recipient. The host laboratory has not been announced."], links: [{ label: "official announcement", url: "https://yessenovfoundation.org/en/7-kazahstanczev-projdut-stazhirovki-v-zarubezhnyh-laboratoriyah-v-2027-godu/" }] },
+      { year: "2026", text: "Republican Student Subject Olympiad in Mathematics — Honorable Mention, Nazarbayev University", details: ["Recognized for commendable performance at the Republican Student Subject Olympiad in Mathematics, held April 11–12, 2026.", "Also received a formal letter of commendation from the Department of Mathematics."], links: [{ label: "official results", url: "https://ssh.nu.edu.kz/tpost/ysjink6u01-republican-mathematical-olympiad-2026-he" }, { label: "diploma", url: "/certificates/republican-olympiad-honorable-mention.jpg" }, { label: "commendation", url: "/certificates/republican-olympiad-commendation.jpg" }] },
       { year: "2024", text: "City University of Hong Kong — USD 80,000+ full-tuition scholarship offer", details: ["Received an admission offer carrying more than USD 80,000 in full-tuition scholarship support."] },
       { year: "2024", text: "Türkiye Bursları — full-ride stipend to Yıldız Technical University, Istanbul", details: ["Selected for Türkiye Bursları with full tuition and stipend support at Yıldız Technical University in Istanbul."] },
       { year: "2022", text: "International Youth Math Contest — Silver Medal, best result from Kazakhstan", details: ["Earned a silver medal and the strongest result among participants from Kazakhstan."] },
@@ -230,7 +261,8 @@ const DATA = {
     },
     now:
       "Research Assistant в INMET: вместе с Prof. Yanwei Wang исследую Fourier Neural Operators для инженерных PDE. " +
-      "Представил эту работу на AIDME-2026 и опубликовал абстракт в сборнике CMAI 2026. " +
+      "Представил эту работу на AIDME-2026 и опубликовал тезисы в сборнике CMAI 2026. " +
+      "Получил грант Фонда Шахмардана Есенова на зарубежную научную стажировку в 2027 году. " +
       "Участник сообщества AI Leadership Program — совместной инициативы 01.AI, Q.AI и Alem.ai под менторством Kai-Fu Lee. " +
       "Education Consultant в BI Education: делаю AI-уроки и задания для подготовки к ЕНТ. " +
       "Оргкомитет Beyond Curriculum: провожу международные контесты (2000+ участников).",
@@ -317,6 +349,34 @@ const DATA = {
     ],
     projects: [
       {
+        name: "KZ Visa RAG",
+        url: "https://cerebrum101.github.io/kz-visa-rag/",
+        line: "Помощник по визовым вопросам для граждан Казахстана. Находит нужные отрывки в датированных копиях официальных страниц и ссылается на них в ответах.",
+        details: ["Реализовал многоязычный поиск BM25, ответы со ссылками на источники и регулярное обновление базы.", "Независимый проект: не официальный сервис и не юридическая консультация."],
+        links: [{ label: "демо", url: "https://cerebrum101.github.io/kz-visa-rag/" }, { label: "GitHub", url: "https://github.com/cerebrum101/kz-visa-rag" }],
+      },
+      {
+        name: "KTZ Live",
+        url: "https://cerebrum101.github.io/ktz-live/",
+        line: "Прототип интерактивной карты: оценивает положение пассажирских поездов по выборке расписаний и данным о путях из OpenStreetMap.",
+        details: ["Можно перемещаться по временной шкале и видеть, когда данные расписания устарели.", "Охват неполный. Положение расчётное, не по GPS; задержки и отмены не учитываются."],
+        links: [{ label: "демо", url: "https://cerebrum101.github.io/ktz-live/" }, { label: "GitHub", url: "https://github.com/cerebrum101/ktz-live" }],
+      },
+      {
+        name: "ModalStripe",
+        url: "https://github.com/cerebrum101/modal-stripe",
+        line: "Сравнил модальную память с управляемым обновлением и механизмы внимания в небольших символьных языковых моделях. Рукопись, код и результаты открыты.",
+        details: ["Сравнил модели примерно на 121 тыс. параметров в трёх запусках с разными начальными значениями генератора случайных чисел. Выводы относятся только к этим моделям и условиям эксперимента."],
+        links: [{ label: "код", url: "https://github.com/cerebrum101/modal-stripe" }, { label: "рукопись", url: "https://github.com/cerebrum101/modal-stripe/blob/main/modal-stripe.pdf" }],
+      },
+      {
+        name: "KZ RAG Eval",
+        url: "https://github.com/cerebrum101/kz-rag-eval",
+        line: "Сравнил Qwen 2.5 3B с поиском BM25 и без него на 21 примере на казахском, русском и английском языках по материалам eGov Казахстана.",
+        details: ["21 пример проверяет семь фактов. По такой выборке нельзя судить о качестве многоязычного поиска в целом."],
+        links: [{ label: "код", url: "https://github.com/cerebrum101/kz-rag-eval" }, { label: "результаты", url: "https://github.com/cerebrum101/kz-rag-eval/blob/main/results/qwen-rag-smoke-summary.md" }],
+      },
+      {
         name: "Course Planner",
         url: "https://courseplan.app",
         line: "Mind-map для пререквизитов курсов NU. 2000+ активных пользователей каждый семестр — ~30% всех студентов бакалавриата.",
@@ -333,7 +393,8 @@ const DATA = {
       },
     ],
     education: [
-      { degree: "Бакалавриат: математика", school: "Nazarbayev University", date: "2023 – н.в." },
+      { degree: "Бакалавриат по математике (Dean’s List)", school: "Nazarbayev University", date: "2024 – 2028 (план)" },
+      { degree: "Подготовительная программа (Foundation Year)", school: "Nazarbayev University", date: "2023 – 2024" },
       { degree: "Основы анализа данных", school: "Astana Hub × Digital & AI Ministry × Udacity", date: "апр – авг 2025" },
     ],
     coursework: [
@@ -354,7 +415,8 @@ const DATA = {
       "Основы программирования",
     ],
     awards: [
-      { year: "2026", text: "Республиканская студенческая предметная олимпиада по математике — Honorable Mention, Nazarbayev University" },
+      { year: "2026", text: "Фонд Шахмардана Есенова: грант программы научных стажировок на 2027 год (7 победителей из 166 претендентов)", details: ["В числе семи победителей из 166 претендентов со всего Казахстана; единственный студент бакалавриата среди победителей. Принимающая лаборатория пока не объявлена."], links: [{ label: "итоги конкурса", url: "https://yessenovfoundation.org/7-kazahstanczev-projdut-stazhirovki-v-zarubezhnyh-laboratoriyah-v-2027-godu/" }] },
+      { year: "2026", text: "Республиканская студенческая предметная олимпиада по математике — Honorable Mention, Nazarbayev University", links: [{ label: "итоги олимпиады", url: "https://ssh.nu.edu.kz/tpost/ysjink6u01-republican-mathematical-olympiad-2026-he" }, { label: "диплом", url: "/certificates/republican-olympiad-honorable-mention.jpg" }] },
       { year: "2024", text: "City University of Hong Kong — оффер на полную оплату обучения (USD 80,000+)" },
       { year: "2024", text: "Türkiye Bursları — полное финансирование в Yıldız Technical University, Istanbul" },
       { year: "2022", text: "International Youth Math Contest — серебро, лучший результат из Казахстана" },
