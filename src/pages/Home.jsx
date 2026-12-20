@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import {
   getSiteData,
@@ -360,12 +359,10 @@ export default function Home() {
 
       <div className="mobile-only">{tutoringSection}</div>
 
-      {/* Blog */}
-      <Section title={t("home.writing")}>
-        <p style={secondary}>
-          {t("home.writingLine")}{" "}
-          <Link to="/blog">{t("home.readBlog")}</Link>.
-        </p>
+      <Section title="Instagram">
+        <a href="https://www.instagram.com/cerebrumactio/" target="_blank" rel="noopener noreferrer">
+          @cerebrumactio
+        </a>
       </Section>
 
       <Section title={t("home.certificates")}>
