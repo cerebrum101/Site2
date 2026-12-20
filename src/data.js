@@ -109,7 +109,7 @@ const DATA = {
         title: "Fourier-Mode Allocation and Physical Error in a One-Dimensional Heat Problem",
         venue: "CMAI 2026 Book of Abstracts",
         date: "2026",
-        line: "Published conference abstract, page 31. Book of Abstracts, 69 pages; ISBN 978-601-08-6470-2.",
+        line: "Published conference abstract, pp. 27–28. Book of Abstracts, 69 pages; ISBN 978-601-08-6470-2.",
         details: [
           "Published as Kim A. in the Book of Abstracts for the 1st International Conference and Workshop on Mathematics and Artificial Intelligence.",
           "Presented as a session talk at Nazarbayev University in Astana during September 9–11, 2026.",
@@ -342,7 +342,7 @@ const DATA = {
         title: "Fourier-Mode Allocation and Physical Error in a One-Dimensional Heat Problem",
         venue: "Сборник абстрактов CMAI 2026",
         date: "2026",
-        line: "Опубликованный конференционный абстракт, стр. 31. Сборник на 69 страниц; ISBN 978-601-08-6470-2.",
+        line: "Опубликованные тезисы доклада, с. 27–28. Сборник на 69 страниц; ISBN 978-601-08-6470-2.",
         details: ["Опубликован как Kim A. в сборнике 1st International Conference and Workshop on Mathematics and Artificial Intelligence.", "Представлен в формате доклада в Nazarbayev University, Астана, 9–11 сентября 2026."],
         links: [{ label: "сборник", url: "https://issai.nu.edu.kz/wp-content/uploads/2026/09/CMAI_2026_Book_of_Abstracts_ISBN.pdf" }, { label: "сертификат", url: "/certificates/cmai-2026-talk.jpg" }],
       },
